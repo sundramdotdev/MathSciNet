@@ -3,7 +3,7 @@ import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import ThemeToggle from './ThemeToggle';
-import logo from '../assets/logo.svg';
+
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -23,7 +23,7 @@ const Navbar = () => {
                 <div className="flex items-center justify-between h-16">
                     {/* Logo */}
                     <Link to="/" className="flex items-center space-x-2 text-math-blue dark:text-white font-bold text-xl">
-                        <img src={logo} alt="MathSciNet" className="h-10 w-10 object-contain" />
+                        <img src="/logo.svg" alt="MathSciNet" className="h-10 w-10 rounded-full object-cover border-slate-200" />
                         <span>MathSciNet</span>
                     </Link>
 

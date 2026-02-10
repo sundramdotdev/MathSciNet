@@ -8,7 +8,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        'math-blue': '#0f172a',    // Deep Slate Blue (Light Mode Primary)
+        'math-blue': '#0f172a', 
+        'brand-blue':'#275DAD',   // Deep Slate Blue (Light Mode Primary)
         'math-dark': '#020617',    // Deep Midnight (Dark Mode Background)
         'math-teal': '#0d9488',    // Teal Accent
         'accent-gold': '#f59e0b',  // Gold Accent

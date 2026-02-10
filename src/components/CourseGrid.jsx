@@ -1,9 +1,10 @@
 import React from 'react';
 import { courses } from '../data/courses';
-import { BookOpen, Award, Atom, Target, ExternalLink, ArrowUpRight } from 'lucide-react';
+import { BookOpen, Award, Atom, Target, ExternalLink, ArrowUpRight, GraduationCap } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const iconMap = {
+    GraduationCap,
     BookOpen,
     Award,
     Atom,
